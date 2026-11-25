@@ -5,8 +5,8 @@
 :root{
     --font-color: rgb(187, 63, 218);
     --navtext-color: rgb(236, 184, 41);
-    --background-color: rgb(10, 10, 10);
-    --backgroundlight-color: rgb(17, 17, 17);
+    --background-color: #0C0B14;
+    --backgroundlight-color: #13121f;
 }
 * {
     margin: 0;
@@ -19,6 +19,16 @@ html{
     font-style: normal;
     font-size: 16px;
     scroll-behavior: smooth;
+}
+body{
+    background-color: var(--background-color);
+    color: var(--font-color);
+    width: 100%;
+    height: 100%;
+}
+section{
+    height: 100vh;
+    scroll-margin-top: 10vh;
 }
 /* #endregion */
 /* #region Navigation */
@@ -89,16 +99,21 @@ header{
     color: var(--navtext-color);
 }
 /* #endregion */
-body{
-    background-color: var(--background-color);
-    color: var(--font-color);
-    width: 100%;
-    height: 100%;
+
+/* #region Home Section Design */
+
+.home__portrait{
+    border: silver 1px solid;
+    border-radius: 5px;
+    margin: 0;
+    padding: 0;
+    display: inline-block;
 }
-section{
-    height: 100vh;
-    scroll-margin-top: 10vh;
+.home__portrait img{
+    height: 20rem;
+    width: auto;
 }
+/* #endregion */
 /* #region BREAKPOINTS MEDIA QUERIES */
 @media (min-width: 768px) {
     .menu,
