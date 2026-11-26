@@ -5,6 +5,8 @@
 :root{
     --font-color: rgb(187, 63, 218);
     --navtext-color: rgb(236, 184, 41);
+    --whitetext-color: white;
+    --silvertext-color: rgb(143, 143, 143);
     --background-color: #0C0B14;
     --backgroundlight-color: #13121f;
 }
@@ -101,17 +103,53 @@ header{
 /* #endregion */
 
 /* #region Home Section Design */
-
+.home__container{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: repeat(50, minmax(0, 1fr));
+    grid-template-rows: repeat(50, minmax(0, 1fr));
+}
+.home__header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    grid-area: 1 / 10 / 12 / 45;
+    /* background-color:  beige; */
+}
 .home__portrait{
-    border: silver 1px solid;
-    border-radius: 5px;
+    
     margin: 0;
     padding: 0;
     display: inline-block;
+
+    grid-area: 12 / 10 / 38 / 45;
 }
 .home__portrait img{
-    height: 20rem;
-    width: auto;
+    border: silver 1px solid;
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.home__quote{
+    border-left: .33rem solid violet;
+    padding-left: .6rem;
+
+    grid-area: 39 / 10 / 45 / 45;
+}
+#whitetext
+{
+    color: var(--whitetext-color);
+}
+#quote,
+#quote--zitat{
+    color: var(--whitetext-color);
+    font-style: italic;
+}
+#techstack,
+#greet{
+    color: var(--silvertext-color);
 }
 /* #endregion */
 /* #region BREAKPOINTS MEDIA QUERIES */
