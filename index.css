@@ -149,7 +149,7 @@ header{
     font-size: .8rem;
     grid-area: 39 / 10 / 44 / 45;
 }
-#whitetext
+.whitetext
 {
     color: var(--whitetext-color);
 }
@@ -159,9 +159,12 @@ header{
     font-style: italic;
 }
 #techstack,
-#greet{
+.silver{
     color: var(--silvertext-color);
 }
+/* #endregion */
+/* #region About Section Design */
+
 /* #endregion */
 /* #region BREAKPOINTS MEDIA QUERIES */
 @media (min-width: 768px) {
